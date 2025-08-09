@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | Junior Tech Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <i class="fas fa-laptop-code"></i>
+            <h1>Create Account</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="level1.html">Beginner</a></li>
+                <li><a href="level2.html">Intermediate</a></li>
+                <li><a href="level3.html">Advanced</a></li>
+                <li><a href="signup.html" class="btn-signup active">Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="signup-form">
+            <h2>Join Junior Tech Quiz</h2>
+            <p>Create an account to save your progress and earn badges!</p>
+            
+            <form id="registration-form">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" required placeholder="techexplorer123">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required placeholder="you@example.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required placeholder="••••••••">
+                </div>
+                
+                <div class="form-group">
+                    <label for="age">Age</label>
+                    <select id="age" required>
+                        <option value="">Select your age</option>
+                        <option value="8-10">8-10 years</option>
+                        <option value="11-13">11-13 years</option>
+                        <option value="14-16">14-16 years</option>
+                        <option value="17+">17+ years</option>
+                    </select>
+                </div>
+                
+                <div class="form-group checkbox">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a></label>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Create Account</button>
+            </form>
+            
+            <div class="login-link">
+                Already have an account? <a href="#">Log in</a>
+            </div>
+        </section>
+        
+        <section class="signup-benefits">
+            <h3>Why Create an Account?</h3>
+            <ul>
+                <li><i class="fas fa-check-circle"></i> Save your quiz progress</li>
+                <li><i class="fas fa-check-circle"></i> Earn achievement badges</li>
+                <li><i class="fas fa-check-circle"></i> Track your learning journey</li>
+                <li><i class="fas fa-check-circle"></i> Compete on leaderboards</li>
+                <li><i class="fas fa-check-circle"></i> Unlock bonus content</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Junior Tech Quiz | Sign Up</p>
+    </footer>
+</body>
+</html>

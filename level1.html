@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beginner Quiz - Flowcharts | Junior Tech Quiz</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <i class="fas fa-project-diagram"></i>
+            <h1>Flowchart Fundamentals</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="level1.html" class="active">Beginner</a></li>
+                <li><a href="level2.html">Intermediate</a></li>
+                <li><a href="level3.html">Advanced</a></li>
+                <li><a href="signup.html" class="btn-signup">Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container quiz-container">
+        <div class="quiz-header">
+            <div class="progress">
+                <div class="progress-bar" style="width: 25%"></div>
+            </div>
+            <div class="score">
+                <span>Score: </span>
+                <strong>0</strong>/10
+            </div>
+        </div>
+
+        <div class="quiz-body">
+    <div class="question active">
+        <h2>1. What does this flowchart symbol represent?</h2>
+        <img src="assert/oval.png" alt="Flowchart start symbol" class="flowchart-img">
+        <div class="options">
+            <button class="option" data-correct="false">A) Decision</button>
+            <button class="option" data-correct="true">B) Start/End</button>
+            <button class="option" data-correct="false">C) Process</button>
+            <button class="option" data-correct="false">D) Input/Output</button>
+        </div>
+        <div class="feedback"></div> <!-- Added feedback container -->
+    </div>
+</div>
+
+            <div class="question">
+                <h2>2. Which symbol would you use for a decision in a flowchart?</h2>
+                <div class="options">
+                    <button class="option">A) Rectangle</button>
+                    <button class="option correct">B) Diamond</button>
+                    <button class="option">C) Oval</button>
+                    <button class="option">D) Parallelogram</button>
+                </div>
+</div><div class="feedback"></div> <!-- Added feedback container -->
+    </div>
+</div>
+
+            </div>
+
+            <div class="question">
+                <h2>3. What is the purpose of a flowchart in programming?</h2>
+                <div class="options">
+                    <button class="option">A) To write actual code</button>
+                    <button class="option correct">B) To visualize the program logic</button>
+                    <button class="option">C) To debug programs</button>
+                    <button class="option">D) To style web pages</button>
+                </div>
+                <div class="feedback"></div> <!-- Added feedback container -->
+    </div>
+            </div>
+            <!-- Add these questions after the existing ones in level1.html -->
+<div class="question">
+    <h2>4. Which flowchart symbol represents an input/output operation?</h2>
+    <div class="options">
+        <button class="option">A) Rectangle</button>
+        <button class="option">B) Diamond</button>
+        <button class="option correct">C) Parallelogram</button>
+        <button class="option">D) Oval</button>
+    </div>
+    <div class="feedback"></div> <!-- Added feedback container -->
+    </div>
+</div>
+
+<div class="question">
+    <h2>5. What does an arrow represent in a flowchart?</h2>
+    <div class="options">
+        <button class="option correct">A) Flow direction</button>
+        <button class="option">B) Decision point</button>
+        <button class="option">C) Data storage</button>
+        <button class="option">D) Process termination</button>
+    </div>
+    <div class="feedback"></div> <!-- Added feedback container -->
+    </div>
+</div>
+
+<div class="question">
+    <h2>6. Which of these is NOT a flowchart benefit?</h2>
+    <div class="options">
+        <button class="option">A) Visualizing program logic</button>
+        <button class="option">B) Debugging programs</button>
+        <button class="option correct">C) Writing final code</button>
+        <button class="option">D) Communicating ideas</button>
+    </div>
+</div>
+ <div class="question">
+            <h2>4. In a login flowchart, after "Enter Password," what symbol comes NEXT?</h2>
+            <div class="options">
+                <button class="option" data-correct="false">A) Oval (Start/End)</button>
+                <button class="option" data-correct="true">B) Diamond (Decision: Valid?)</button>
+                <button class="option" data-correct="false">C) Rectangle (Print Error)</button>
+                <button class="option" data-correct="false">D) Circle (Connector)</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Question 5 (Expert) -->
+        <div class="question">
+            <h2>5. Which symbol is MISUSED in this flowchart? (Assume standard conventions)</h2>
+            <img src="assets/misused.png" alt="Flowchart with error" class="flowchart-img">
+            <div class="options">
+                <button class="option" data-correct="false">A) Oval for "Start"</button>
+                <button class="option" data-correct="false">B) Rectangle for "Calculate"</button>
+                <button class="option" data-correct="true">C) Diamond for "Print Result"</button>
+                <button class="option" data-correct="false">D) Arrow for flow direction</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+    </div>
+       <!-- Question 3 (Riddle) -->
+        <div class="question">
+            <h2>3. I’m a parallelogram in flowcharts. I’m neither a process nor a decision. What am I?</h2>
+            <div class="options">
+                <button class="option" data-correct="false">A) Terminator</button>
+                <button class="option" data-correct="true">B) Input/Output</button>
+                <button class="option" data-correct="false">C) Connector</button>
+                <button class="option" data-correct="false">D) Arrow</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+            <div class="quiz-footer">
+                <button class="btn btn-primary" id="next-btn">Next Question</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Junior Tech Quiz | Beginner Level</p>
+    </footer>
+    <div>
+        <script src="quiz.js"></script>
+    </div>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Results | Junior Tech Quiz</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <i class="fas fa-trophy"></i>
+            <h1>Quiz Results</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="level1.html">Beginner</a></li>
+                <li><a href="level2.html">Intermediate</a></li>
+                <li><a href="level3.html">Advanced</a></li>
+                <li><a href="signup.html" class="btn-signup">Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container results-container">
+        <section class="results-summary">
+            <div class="result-card">
+                <h2>Flowchart Fundamentals</h2>
+                <div class="score-display">
+                    <div class="circular-progress" data-score="85">
+                        <svg>
+                            <circle class="progress-bg" cx="75" cy="75" r="65"></circle>
+                            <circle class="progress-fill" cx="75" cy="75" r="65"></circle>
+                        </svg>
+                        <div class="progress-text">
+                            <span>85%</span>
+                        </div>
+                    </div>
+                </div>
+                <p>You scored <strong>8.5</strong> out of <strong>10</strong></p>
+                <div class="result-details">
+                    <div class="detail correct">
+                        <span>8</span> Correct
+                    </div>
+                    <div class="detail incorrect">
+                        <span>2</span> Incorrect
+                    </div>
+                </div>
+            </div>
+            
+            <div class="badges-earned">
+                <h3>Badges Earned</h3>
+                <div class="badge-list">
+                    <div class="badge">
+                        <i class="fas fa-shapes"></i>
+                        <span>Flowchart Explorer</span>
+                    </div>
+                    <div class="badge">
+                        <i class="fas fa-medal"></i>
+                        <span>Quick Thinker</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="question-review">
+            <h2>Review Your Answers</h2>
+            
+            <div class="review-item correct">
+                <h3>1. What does this flowchart symbol represent?</h3>
+                <p>Your answer: <strong>Start/End</strong> (Correct)</p>
+            </div>
+            
+            <div class="review-item incorrect">
+                <h3>2. Which symbol would you use for a decision?</h3>
+                <p>Your answer: <strong>Rectangle</strong> (Incorrect)</p>
+                <p class="correct-answer">Correct answer: <strong>Diamond</strong></p>
+            </div>
+            
+            <div class="action-buttons">
+                <a href="level1.html" class="btn btn-gold">Try Again</a>
+                <a href="level2.html" class="btn btn-primary">Next Level</a>
+                <a href="index.html" class="btn btn-secondary">Return Home</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Junior Tech Quiz | Results</p>
+    </footer>
+</body>
+</html>

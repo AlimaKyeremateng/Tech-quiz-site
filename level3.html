@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Quiz - HTML/CSS | Junior Tech Quiz</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <i class="fas fa-code"></i>
+            <h1>HTML/CSS Mastery</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="level1.html">Beginner</a></li>
+                <li><a href="level2.html">Intermediate</a></li>
+                <li><a href="level3.html" class="active">Advanced</a></li>
+                <li><a href="signup.html" class="btn-signup">Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container quiz-container">
+        <div class="quiz-header">
+            <div class="progress">
+                <div class="progress-bar" style="width: 25%"></div>
+            </div>
+            <div class="score">
+                <span>Score: </span>
+                <strong>0</strong>/10
+            </div>
+        </div>
+
+        <div class="quiz-body">
+            <div class="question active">
+                <h2>1. What does HTML stand for?</h2>
+                <div class="options">
+                    <button class="option correct">A) HyperText Markup Language</button>
+                    <button class="option">B) Hyperlinks and Text Markup Language</button>
+                    <button class="option">C) Home Tool Markup Language</button>
+                    <button class="option">D) High Tech Modern Language</button>
+                </div>
+            </div>
+
+            <div class="question">
+                <h2>2. Which tag creates a paragraph in HTML?</h2>
+                <div class="options">
+                    <button class="option">&lt;para&gt;</button>
+                    <button class="option correct">&lt;p&gt;</button>
+                    <button class="option">&lt;paragraph&gt;</button>
+                    <button class="option">&lt;text&gt;</button>
+                </div>
+            </div>
+
+            <div class="question">
+                <h2>3. What does CSS stand for?</h2>
+                <div class="options">
+                    <button class="option">A) Computer Style Sheets</button>
+                    <button class="option correct">B) Cascading Style Sheets</button>
+                    <button class="option">C) Creative Style System</button>
+                    <button class="option">D) Colorful Style Syntax</button>
+                </div>
+            </div>
+
+            <div class="question">
+                <h2>4. Which property changes text color in CSS?</h2>
+                <div class="options">
+                    <button class="option">A) text-color</button>
+                    <button class="option correct">B) color</button>
+                    <button class="option">C) font-color</button>
+                    <button class="option">D) text-style</button>
+                </div>
+            </div>
+
+            <div class="question">
+                <h2>5. Which HTML element is for creating hyperlinks?</h2>
+                <div class="options">
+                    <button class="option correct">A) &lt;a&gt;</button>
+                    <button class="option">B) &lt;link&gt;</button>
+                    <button class="option">C) &lt;href&gt;</button>
+                    <button class="option">D) &lt;hyperlink&gt;</button>
+                </div>
+            </div>
+
+            <div class="quiz-footer">
+                <button class="btn btn-primary" id="next-btn">Next Question</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Junior Tech Quiz | Advanced Level</p>
+    </footer>
+</body>
+</html>
